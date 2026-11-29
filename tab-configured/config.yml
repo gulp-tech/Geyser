@@ -84,8 +84,6 @@ scoreboard:
   toggle-command: /sb
   remember-toggle-choice: false
   hidden-by-default: false
-  use-numbers: false
-  static-number: 0
   delay-on-join-milliseconds: 0
   scoreboards:
     default:
@@ -98,8 +96,6 @@ scoreboard:
         - ""
         - " &fУ/С: &5%statistic_player_kills%&7/&c%statistic_deaths%"
         - " &fВ игре: &e%statistic_hours_played%ч"
-    unused_old:
-      display-condition: "false"
       title: "<#E0B11E>MyServer</#FF0000>"
       display-condition: "%player-version-id%>=765;%bedrock%=false" # Only display it to players using 1.20.3+ AND NOT bedrock edition
       lines:
