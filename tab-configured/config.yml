@@ -67,7 +67,7 @@ prevent-spectator-effect:
 
 # https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar
 bossbar:
-  enabled: true
+  enabled: false
   toggle-command: /bossbar
   remember-toggle-choice: false
   hidden-by-default: false
@@ -84,6 +84,8 @@ scoreboard:
   toggle-command: /sb
   remember-toggle-choice: false
   hidden-by-default: false
+  use-numbers: false
+  static-number: 0
   delay-on-join-milliseconds: 0
   scoreboards:
     default:
@@ -98,6 +100,22 @@ scoreboard:
         - " &fВ игре: &e%statistic_hours_played%ч"
     unused_old:
       display-condition: "false"
+      title: "<#E0B11E>MyServer</#FF0000>"
+      display-condition: "%player-version-id%>=765;%bedrock%=false" # Only display it to players using 1.20.3+ AND NOT bedrock edition
+      lines:
+        - "&7%date%"
+        - "%animation:MyAnimation1%"
+        - "&6Online:"
+        - "* &eOnline&7:||%online%"
+        - "* &eCurrent World&7:||%worldonline%"
+        - "* &eStaff&7:||%staffonline%"
+        - ""
+        - "&6Personal Info:"
+        - "* &bRank&7:||%group%"
+        - "* &bPing&7:||%ping%&8ms"
+        - "* &bWorld&7:||%world%"
+        - "%animation:MyAnimation1%"
+    scoreboard:
       title: "<#E0B11E>MyServer</#FF0000>"
       lines:
         - "&7%date%"
