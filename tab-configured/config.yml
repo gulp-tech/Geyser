@@ -86,23 +86,18 @@ scoreboard:
   hidden-by-default: false
   delay-on-join-milliseconds: 0
   scoreboards:
-    scoreboard-1.20.3+:
-      title: "<#E0B11E>MyServer</#FF0000>"
-      display-condition: "%player-version-id%>=765;%bedrock%=false" # Only display it to players using 1.20.3+ AND NOT bedrock edition
+    default:
+      title: "&#FF4500&lV&#FF5E00&lO&#FF7700&lI&#FF9000&lD&f&lPE"
       lines:
-        - "&7%date%"
-        - "%animation:MyAnimation1%"
-        - "&6Online:"
-        - "* &eOnline&7:||%online%"
-        - "* &eCurrent World&7:||%worldonline%"
-        - "* &eStaff&7:||%staffonline%"
+        - " &fИмя: &e%player_name%"
+        - " &fДонат: %luckperms_prefix%"
+        - " &fМонеты: &e%vault_eco_balance_fixed%"
+        - " &fСапфиры: &b%playerpoints_points%"
         - ""
-        - "&6Personal Info:"
-        - "* &bRank&7:||%group%"
-        - "* &bPing&7:||%ping%&8ms"
-        - "* &bWorld&7:||%world%"
-        - "%animation:MyAnimation1%"
-    scoreboard:
+        - " &fУ/С: &5%statistic_player_kills%&7/&c%statistic_deaths%"
+        - " &fВ игре: &e%statistic_hours_played%ч"
+    unused_old:
+      display-condition: "false"
       title: "<#E0B11E>MyServer</#FF0000>"
       lines:
         - "&7%date%"
