@@ -87,7 +87,7 @@ scoreboard:
   delay-on-join-milliseconds: 0
   scoreboards:
     default:
-      title: ""
+      title: "&#00BFFF&lV&#0099FF&lO&#0073FF&lI&#004DFF&lD&#3399FF&lP&#66CCFF&lE"
       lines:
         - " &fИмя: &e%player_name%"
         - " &fДонат: %luckperms_prefix%"
